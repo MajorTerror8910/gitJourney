@@ -1,8 +1,8 @@
 
-// ==========================================
-// CREATOR LAUNCH KIT
-// Main JavaScript File
-// ==========================================
+ // ==========================================
+ // CREATOR LAUNCH KIT
+ // Main JavaScript File
+ // ==========================================
 
 document.addEventListener("DOMContentLoaded", function () {
 
@@ -15,6 +15,66 @@ document.addEventListener("DOMContentLoaded", function () {
 
     // Find the progress display
     const progressText = document.getElementById("progress");
+
+    // Storage key
+    const storageKey = "creatorLaunchKitChecklist";
+
+    // Restore saved checklist progress
+    function loadProgress() {
+
+        try {
+
+            const savedProgress = localStorage.getItem(storageKey);
+
+            if (!savedProgress) {
+                return;
+            }
+
+            const completedTasks = JSON.parse(savedProgress);
+
+            // Validate saved data
+            if (!Array.isArray(completedTasks)) {
+                return;
+            }
+
+            // Restore checkbox states
+            tasks.forEach(function (task, index) {
+
+                if (typeof completedTasks[index] === "boolean") {
+                    task.checked = completedTasks[index];
+                }
+
+            });
+
+        } catch (error) {
+
+            console.error("Could not load saved progress:", error);
+
+        }
+
+    }
+
+    // Save checklist progress
+    function saveProgress() {
+
+        try {
+
+            const completedTasks = Array.from(tasks).map(function (task) {
+                return task.checked;
+            });
+
+            localStorage.setItem(
+                storageKey,
+                JSON.stringify(completedTasks)
+            );
+
+        } catch (error) {
+
+            console.error("Could not save progress:", error);
+
+        }
+
+    }
 
     // Calculate completed tasks
     function updateProgress() {
@@ -32,23 +92,33 @@ document.addEventListener("DOMContentLoaded", function () {
 
         });
 
-        // Calculate completion percentage
+        // Calculate percentage
         const percentage = totalTasks === 0
             ? 0
             : Math.round((completedTasks / totalTasks) * 100);
 
         // Update progress display
         if (progressText) {
+
             progressText.textContent =
                 "Progress: " + percentage + "%";
+
         }
 
     }
 
+    // Restore saved progress before updating display
+    loadProgress();
+
     // Listen for checkbox changes
     tasks.forEach(function (task) {
 
-        task.addEventListener("change", updateProgress);
+        task.addEventListener("change", function () {
+
+            saveProgress();
+            updateProgress();
+
+        });
 
     });
 
@@ -150,8 +220,10 @@ Stay connected, show your support, and be part of the journey!
             const announcement = announcementOutput.textContent.trim();
 
             if (!announcement) {
+
                 announcementOutput.textContent =
                     "Generate an announcement before copying.";
+
                 return;
             }
 
