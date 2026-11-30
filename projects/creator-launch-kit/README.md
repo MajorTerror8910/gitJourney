@@ -1,72 +1,99 @@
-Creator Launch Kit 🚀
 
-A free toolkit to help independent creators organize, prepare, and promote their creative projects.
+# Creator Launch Kit 🚀
 
-About
+A web-based toolkit in development to help independent creators prepare, organize, and promote their creative projects.
 
-Creator Launch Kit is a project within Git Journey, created to develop practical web development skills while building something useful for independent creators.
+## About
 
-The goal is to bring essential project preparation and promotion tools together in one accessible platform.
+Creator Launch Kit is part of the Git Journey portfolio.
 
-The Problem
+The project aims to bring useful creative project preparation and promotion tools together in one accessible platform.
 
-Independent creators often rely on different tools to manage their creative projects.
+It is being developed for:
+
+- Independent artists and music producers.
+- Content creators.
+- Writers.
+- Creative entrepreneurs.
+
+## The Problem
+
+Independent creators often use different tools to manage their projects.
 
 They may struggle with:
 
-- Preparing music and creative releases.
+- Preparing creative releases.
 - Creating promotional announcements.
 - Planning social media content.
-- Organizing project information and tasks.
+- Organizing project information.
 - Finding useful free resources.
 
-Creator Launch Kit aims to make these tasks easier through simple, accessible tools.
+Creator Launch Kit aims to make these tasks easier through simple web-based tools.
 
-Planned Features
+## Current Features
 
-1. Release Preparation Checklist
+### Release Preparation Checklist
 
-Help creators track important steps before releasing a project.
+The first working prototype includes:
 
-2. Social Media Announcement Generator
+- Six release preparation tasks.
+- Interactive checkboxes.
+- Automatic completion percentage.
 
-Help users prepare promotional announcements for their projects.
+**Status:** Prototype implemented.
 
-3. Content Planner
+## Planned Features
 
-Organize promotional ideas and content schedules.
+The following features are still in development planning:
 
-4. Project Organizer
+- Social Media Announcement Generator.
+- Content Planner.
+- Project Organizer.
+- Creator Resources.
 
-Keep project details, tasks, and progress organized.
+## Free and Premium Development Direction
 
-5. Creator Resources
+**Free version:** The initial direction is to provide useful basic creator tools.
 
-Provide a collection of useful tools and free resources.
+**Premium:** Advanced promotional tools, project management and additional resources are being explored as future possibilities.
 
-Technologies
+Premium features, pricing and availability have not been finalized.
 
-The project will use:
+## Technologies
 
-- HTML — website structure.
-- CSS — design and layout.
-- JavaScript — interactive features.
-- Git — version control.
-- GitHub — project hosting and collaboration.
+- HTML — Website structure.
+- CSS — Design and layout.
+- JavaScript — Interactive functionality.
+- Git — Version control.
+- GitHub — Source code management.
+- GitHub Pages — Website hosting.
 
-Development Roadmap
+## Live Demo
 
-1. Establish the project folder structure.
-2. Build the main HTML homepage.
-3. Create the website design using CSS.
-4. Add interactive features using JavaScript.
-5. Test functionality and mobile compatibility.
-6. Improve documentation.
-7. Publish a working online demo.
+[Open Creator Launch Kit](https://majorterror8910.github.io/gitJourney/)
 
-Learning Goals
+## Project Documentation
 
-This project will help develop practical skills in:
+Detailed development documentation:
+
+- [Architecture](docs/architecture.md)
+- [Features](docs/features.md)
+- [Testing Guide](docs/testing.md)
+- [Quality Control](docs/quality-control.md)
+
+## Development Roadmap
+
+1. Establish project structure.
+2. Build the homepage.
+3. Develop the release checklist.
+4. Configure GitHub Pages deployment.
+5. Improve mobile responsiveness and accessibility.
+6. Develop additional creator tools.
+7. Test, document and improve the project.
+
+## Learning Goals
+
+This project helps develop practical skills in:
 
 - Frontend web development.
 - JavaScript programming.
@@ -75,28 +102,26 @@ This project will help develop practical skills in:
 - Documentation and testing.
 - Open-source collaboration.
 
-Project Status
+## Project Status
 
-Current stage: Project setup and infrastructure.
+**Current stage:** Foundation and prototype development.
 
-Features will be developed gradually, tested, and improved as the project grows.
+The initial website and release preparation checklist are implemented. GitHub Pages deployment is configured.
 
-Developer
+Additional features will be developed and tested gradually.
 
-Maja Moreki
+## Developer
 
-GitHub: "MajorTerror8910" (https://github.com/MajorTerror8910)
-
-Email: terrorstudio89@gmail.com
-
+Maja Moreki  
+GitHub: [MajorTerror8910](https://github.com/MajorTerror8910)  
 Location: South Africa
 
-Contributions
+## Feedback and Contributions
 
-Ideas, feedback, suggestions, bug reports, and contributions are welcome.
+Ideas, feedback, suggestions, bug reports and contributions are welcome.
 
-Please read the main repository's "CONTRIBUTING.md" (../../CONTRIBUTING.md) before contributing.
+Please read the main repository's [Contributing Guide](../../CONTRIBUTING.md) before contributing.
 
 ---
 
-Part of Git Journey — Learn. Build. Document. Contribute.
+Part of **Git Journey — Learn. Build. Document. Contribute.**
