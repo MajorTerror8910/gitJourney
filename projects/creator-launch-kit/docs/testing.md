@@ -1,20 +1,20 @@
-# Creator Launch Kit — Testing
+Creator Launch Kit — Testing
 
-## 1. Purpose
+1. Purpose
 
 This document explains how Creator Launch Kit should be tested during development.
 
 The goal is to identify problems before publishing updates.
 
-## 2. Website Testing
+2. Website Testing
 
 - Check that the homepage loads.
 - Check that navigation links work.
 - Check that all sections display correctly.
-- Check that images load correctly.
+- Check that all linked CSS and JavaScript files load correctly.
 - Check that there are no broken links.
 
-## 3. Release Checklist Testing
+3. Release Checklist Testing
 
 - Confirm all checklist tasks appear.
 - Tick a task and check progress.
@@ -22,7 +22,7 @@ The goal is to identify problems before publishing updates.
 - Confirm the percentage is calculated correctly.
 - Check that the page does not produce JavaScript errors.
 
-## 4. Mobile Testing
+4. Mobile Testing
 
 - Test on an Android phone.
 - Check text readability.
@@ -31,7 +31,7 @@ The goal is to identify problems before publishing updates.
 - Check horizontal scrolling.
 - Check page layout on different screen sizes.
 
-## 5. Browser Testing
+5. Browser Testing
 
 Where possible, test using:
 
@@ -39,7 +39,7 @@ Where possible, test using:
 - Mozilla Firefox.
 - Microsoft Edge.
 
-## 6. Code Quality
+6. Code Quality
 
 - Check HTML structure.
 - Check CSS styling.
@@ -47,7 +47,7 @@ Where possible, test using:
 - Remove unnecessary code.
 - Keep files organized.
 
-## 7. Deployment Testing
+7. Deployment Testing
 
 After publishing an update:
 
@@ -56,7 +56,7 @@ After publishing an update:
 - Open the live website.
 - Check that the latest changes appear.
 
-## 8. Bug Reporting
+8. Bug Reporting
 
 Record problems with:
 
@@ -66,7 +66,7 @@ Record problems with:
 - Actual result.
 - Device and browser used.
 
-## 9. Testing Principle
+9. Testing Principle
 
 Test every important change before considering it complete.
 
