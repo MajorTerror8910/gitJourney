@@ -1,11 +1,16 @@
-
 # Git Journey 🚀
 
-## About
+### Learn. Build. Document. Contribute.
 
-Git Journey is my personal learning and development project.
+Welcome to my Git and GitHub learning journey.
 
-I'm learning Git, GitHub, software development, and open-source collaboration through practical projects.
+I'm learning software development through practical projects, open-source collaboration, and continuous improvement.
+
+## About This Project
+
+Git Journey is my personal development and learning lab.
+
+The goal is to understand version control, GitHub workflows, web development, and open-source contribution by building real projects that solve practical problems.
 
 ## My Mission
 
@@ -13,26 +18,63 @@ To develop practical technical skills, build useful tools, solve real problems, 
 
 ## Main Project
 
-Creator Launch Kit
+### Creator Launch Kit
 
 A free toolkit designed to help independent creators organize, prepare, and promote their creative projects.
 
-## Learning Roadmap
+## Technologies
 
-- [ ] Git and GitHub fundamentals
+- Git
+- GitHub
+- HTML
+- CSS
+- JavaScript
+
+## Learning Goals
+
+- [ ] Understand version control.
+- [ ] Learn Git commands and workflows.
+- [ ] Understand repository management.
+- [ ] Learn branching and merging.
+- [ ] Build practical web applications.
+- [ ] Improve HTML, CSS, and JavaScript skills.
+- [ ] Understand open-source collaboration.
+- [ ] Develop professional documentation.
+- [ ] Build a public developer portfolio.
+
+## Project Roadmap
+
+- [ ] Git and GitHub foundations
 - [ ] Repository management
-- [ ] Branching and merging
-- [ ] HTML, CSS and JavaScript
+- [ ] HTML and CSS development
+- [ ] JavaScript fundamentals
 - [ ] Building practical tools
-- [ ] Documentation
 - [ ] Open-source collaboration
+- [ ] Portfolio development
+- [ ] Public project launch
+
+## Development Philosophy
+
+Learn by doing. Build with purpose.  
+Document the process. Share knowledge.  
+Improve continuously.
 
 ## Developer
 
-MajorTerror8910
+**Name:** Maja Moreki
 
-Learning by building. Improving by doing.
+**GitHub:** [@MajorTerror8910](https://github.com/MajorTerror8910)
 
-## Status
+**Email:** terrorstudio89@gmail.com
 
-Currently learning and building.
+**Location:** South Africa 🇿🇦
+
+## Project Status
+
+Currently learning, experimenting, and building.
+
+Contributions, feedback, suggestions, and constructive criticism are welcome.
+
+---
+
+*This is a continuous learning journey. Every commit represents progress.*
