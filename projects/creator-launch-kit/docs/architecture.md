@@ -24,14 +24,14 @@ creator-launch-kit/
 ├── assets/
 │   ├── css/
 │   │   └── style.css
-│   ├── js/
-│   │   └── script.js
-│   └── images/
+│   └── js/
+│       └── script.js
 └── docs/
-    ├── project-plan.md
     ├── architecture.md
     ├── features.md
-    └── testing.md
+    ├── testing.md
+    └── quality-control.md
+
 ```
 
 ## 4. Main Components
